@@ -14,13 +14,14 @@ android {
         minSdk = 23
         targetSdk = 37
         versionCode = 1
-        versionName = "20260927"
+        versionName = "20261004"
     }
 
     buildTypes {
         release {
             optimization {
                 enable = true // Enables code and resource optimizations.
+                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
             }
         }
     }
