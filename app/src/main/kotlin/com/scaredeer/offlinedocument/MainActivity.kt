@@ -37,9 +37,7 @@ class MainActivity : ComponentActivity() {
                 Scaffold { innerPadding ->
                     PersistentWebView(
                         url = "$OFFLINE_DOCUMENT_ROOT/$HOME_DOCUMENT",
-                        modifier = Modifier
-                            .padding(innerPadding)
-                            .fillMaxSize()
+                        modifier = Modifier.padding(innerPadding)
                     ) {
                         finish()
                     }
@@ -97,6 +95,6 @@ fun PersistentWebView(url: String, modifier: Modifier = Modifier, onBack: () -> 
 
             webViewReference = null
         },
-        modifier = modifier
+        modifier = modifier.fillMaxSize()
     )
 }
