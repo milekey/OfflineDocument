@@ -6,15 +6,17 @@ plugins {
 android {
     namespace = "com.scaredeer.offlinedocument"
     compileSdk {
-        version = release(37)
+        version = release(37) {
+            minorApiLevel = 1
+        }
     }
 
     defaultConfig {
         applicationId = "com.scaredeer.offlinedocument"
-        minSdk = 23
+        minSdk = 24
         targetSdk = 37
         versionCode = 1
-        versionName = "20261031"
+        versionName = "20261121"
     }
 
     buildTypes {
